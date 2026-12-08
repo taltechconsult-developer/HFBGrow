@@ -1,0 +1,6 @@
+{
+  "name": "FurniHub - Multi-Vendor Furniture Marketplace",
+  "description": "Modern, production-ready full-stack furniture e-commerce marketplace featuring multi-vendor storefronts, Paystack payments, WhatsApp ordering, and admin governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
